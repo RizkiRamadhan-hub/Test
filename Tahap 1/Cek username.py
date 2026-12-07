@@ -6,7 +6,7 @@ syarat username:
 """)
 uname = input("masukan username anda: ")
 
-if len(uname) < 4 or len(uname) > 15 or " " in uname:
+if len(uname) < 5 or len(uname) > 15 or " " in uname:
   print ("username tdk valid")
 else:
   print ("username valid")
